@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install test tools
+        run: python -m pip install pytest jsonschema
+      - name: Validate the committed dataset against the schema
+        run: python scripts/validate.py
+      - name: Parser, build and dataset tests
+        run: python -m pytest -q
+      - name: Lookup logic and headless-Chrome page tests
+        env:
+          REQUIRE_BROWSER: "1"
+          CHROME_BIN: /usr/bin/google-chrome
+        run: node --test 'tests/js/*.test.js'

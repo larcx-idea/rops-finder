@@ -1,0 +1,8 @@
+url,result,http_status,final_url,error,checked_at
+https://www.bare-co.com/home.aspx,answered,200,https://www.bare-co.com/home.aspx,,2026-12-01T00:46:01Z
+http://www.fredricksequipment.com/,answered,200,https://www.fredricksequipment.com/,,2026-12-01T00:46:05Z
+http://justtractorparts.com/,moved,302,http://surveymrs.com,redirects to another site (surveymrs.com),2026-12-01T00:46:08Z
+http://www.ibullmfg.com/,answered,200,https://ibullmfg.com/,,2026-12-01T00:46:10Z
+https://www.facebook.com/ibullmfg/,answered,200,https://www.facebook.com/ibullmfg/,,2026-12-01T00:46:13Z
+http://www.kubota.com/priorproduct/GrayMarketFindOut.aspx,check,404,https://www.kubota.com/priorproduct/GrayMarketFindOut.aspx,HTTP 404 (this page is gone; the site may still exist),2026-12-01T00:46:15Z
+http://www.cdc.gov/niosh/topics/aginjury/crops/,check,404,https://www.cdc.gov/niosh/topics/aginjury/crops/,HTTP 404 (this page is gone; the site may still exist),2026-12-01T00:46:18Z

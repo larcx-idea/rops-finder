@@ -1,0 +1,320 @@
+{
+  "_about": "Hand-maintained. Maps words people type for a tractor make to the guide's make pages (slugs). The page also adds every make page's own name automatically (e.g. 'Ford or New Holland' gives 'ford' and 'new holland'). An alias may point to more than one page; the finder then shows a card for each page. Add an alias only when the guide itself puts that brand on that page. 'ask_uncovered' on an alias names entries in 'uncovered_makes' that the same word can also mean: typed on its own (no make picked in the Make box), such an alias never gives a card; the finder asks which make the tractor is. 'uncovered_makes' are makes the guide did not cover: typing one always reads UNKNOWN with its note. 'make_notes' are shown on every card for that make page. 'model_notes' are shown on every card for one model number on one make page, with their sources; use them when one model number named different tractors. 'related_makes' lists make pages that can hold the same tractors under another badge (the guide's own page names or notes say so); any card then offers the other page when it lists the same model, as a button, never as a listing. Open an issue or pull request to change this file.",
+  "make_aliases": [
+    {
+      "alias": "allis chalmers",
+      "makes": [
+        "allis-chalmers"
+      ]
+    },
+    {
+      "alias": "allis",
+      "makes": [
+        "allis-chalmers"
+      ]
+    },
+    {
+      "alias": "ac",
+      "makes": [
+        "allis-chalmers"
+      ]
+    },
+    {
+      "alias": "bolens",
+      "makes": [
+        "bolens-iseki"
+      ]
+    },
+    {
+      "alias": "iseki",
+      "makes": [
+        "iseki",
+        "bolens-iseki"
+      ],
+      "note": "The guide has two pages for Iseki: 'Iseki' and 'Bolens-Iseki'. Both are searched."
+    },
+    {
+      "alias": "case",
+      "makes": [
+        "case-case-ih"
+      ]
+    },
+    {
+      "alias": "case ih",
+      "makes": [
+        "case-case-ih"
+      ]
+    },
+    {
+      "alias": "caseih",
+      "makes": [
+        "case-case-ih"
+      ]
+    },
+    {
+      "alias": "j i case",
+      "makes": [
+        "case-case-ih"
+      ]
+    },
+    {
+      "alias": "ji case",
+      "makes": [
+        "case-case-ih"
+      ]
+    },
+    {
+      "alias": "david brown",
+      "makes": [
+        "david-brown"
+      ]
+    },
+    {
+      "alias": "db",
+      "makes": [
+        "david-brown"
+      ]
+    },
+    {
+      "alias": "fiat",
+      "makes": [
+        "fiat-fiat-hesston"
+      ]
+    },
+    {
+      "alias": "fiat hesston",
+      "makes": [
+        "fiat-fiat-hesston"
+      ]
+    },
+    {
+      "alias": "hesston",
+      "makes": [
+        "fiat-fiat-hesston"
+      ]
+    },
+    {
+      "alias": "ford",
+      "makes": [
+        "ford-new-holland"
+      ]
+    },
+    {
+      "alias": "new holland",
+      "makes": [
+        "ford-new-holland"
+      ]
+    },
+    {
+      "alias": "nh",
+      "makes": [
+        "ford-new-holland"
+      ]
+    },
+    {
+      "alias": "fordson",
+      "makes": [
+        "ford-new-holland"
+      ],
+      "note": "The guide lists Fordson-era models (Dexta, Major, Power Major, Super Major) on its 'Ford or New Holland' page."
+    },
+    {
+      "alias": "international",
+      "makes": [
+        "international-farmall"
+      ]
+    },
+    {
+      "alias": "international harvester",
+      "makes": [
+        "international-farmall"
+      ]
+    },
+    {
+      "alias": "ih",
+      "makes": [
+        "international-farmall"
+      ]
+    },
+    {
+      "alias": "farmall",
+      "makes": [
+        "international-farmall"
+      ]
+    },
+    {
+      "alias": "mccormick",
+      "makes": [
+        "international-farmall"
+      ],
+      "ask_uncovered": [
+        "mccormick tractors"
+      ],
+      "note": "“McCormick” on its own can also mean the McCormick tractors built from about 2000 (McCormick Tractors International), which the guide did not cover. Older McCormick and McCormick-Deering tractors were International Harvester's."
+    },
+    {
+      "alias": "mccormick deering",
+      "makes": [
+        "international-farmall"
+      ]
+    },
+    {
+      "alias": "john deere",
+      "makes": [
+        "john-deere"
+      ]
+    },
+    {
+      "alias": "deere",
+      "makes": [
+        "john-deere"
+      ]
+    },
+    {
+      "alias": "jd",
+      "makes": [
+        "john-deere"
+      ]
+    },
+    {
+      "alias": "massey ferguson",
+      "makes": [
+        "massey-ferguson-ferguson"
+      ]
+    },
+    {
+      "alias": "massey",
+      "makes": [
+        "massey-ferguson-ferguson"
+      ],
+      "ask_uncovered": [
+        "massey harris"
+      ],
+      "note": "“Massey” on its own can also mean Massey-Harris (built before 1958), which the guide did not cover. Check the badge on your tractor."
+    },
+    {
+      "alias": "mf",
+      "makes": [
+        "massey-ferguson-ferguson"
+      ]
+    },
+    {
+      "alias": "ferguson",
+      "makes": [
+        "massey-ferguson-ferguson"
+      ],
+      "note": "The guide's instructions page warns that some people call a tractor sold new in the 1950s as a “Ferguson” a “Massey Ferguson”, and its Massey Ferguson or Ferguson page lists some numbers both bare and with letters (for example “30” and “TO-30”). Check the badge and serial number on yours."
+    },
+    {
+      "alias": "valtra",
+      "makes": [
+        "valtra-valmet"
+      ]
+    },
+    {
+      "alias": "valmet",
+      "makes": [
+        "valtra-valmet"
+      ]
+    },
+    {
+      "alias": "zen noh",
+      "makes": [
+        "zen-noh"
+      ]
+    },
+    {
+      "alias": "zennoh",
+      "makes": [
+        "zen-noh"
+      ]
+    },
+    {
+      "alias": "j d",
+      "makes": [
+        "john-deere"
+      ]
+    },
+    {
+      "alias": "m f",
+      "makes": [
+        "massey-ferguson-ferguson"
+      ]
+    },
+    {
+      "alias": "case international",
+      "makes": [
+        "case-case-ih"
+      ]
+    }
+  ],
+  "related_makes": [
+    {
+      "makes": [
+        "case-case-ih",
+        "david-brown"
+      ],
+      "note": "The guide says Case bought David Brown, and some of the same tractors were sold in the U.S. as Case and in Europe as David Brown. If your model is listed on the other page, tell the supplier exactly which badge and model your tractor has."
+    },
+    {
+      "makes": [
+        "international-farmall",
+        "case-case-ih"
+      ],
+      "note": "The guide's Case page also holds tractors sold under the Case International and Case IH names, which continued International Harvester models after Case bought IH's farm equipment business in 1985. If your model is listed on the other page, tell the supplier exactly which badge and model your tractor has."
+    }
+  ],
+  "uncovered_makes": [
+    {
+      "alias": "massey harris",
+      "name": "Massey-Harris",
+      "button": "Massey-Harris",
+      "note": "Massey-Harris tractors (including Massey-Harris-Ferguson) were built before 1958, when the company took the Massey Ferguson name. The guide had no Massey-Harris page, so it listed no kit for any Massey-Harris model. A Massey Ferguson with the same number is a different tractor."
+    },
+    {
+      "alias": "mh",
+      "name": "Massey-Harris",
+      "button": "Massey-Harris",
+      "note": "Massey-Harris tractors (including Massey-Harris-Ferguson) were built before 1958, when the company took the Massey Ferguson name. The guide had no Massey-Harris page, so it listed no kit for any Massey-Harris model. A Massey Ferguson with the same number is a different tractor."
+    },
+    {
+      "alias": "m h",
+      "name": "Massey-Harris",
+      "button": "Massey-Harris",
+      "note": "Massey-Harris tractors (including Massey-Harris-Ferguson) were built before 1958, when the company took the Massey Ferguson name. The guide had no Massey-Harris page, so it listed no kit for any Massey-Harris model. A Massey Ferguson with the same number is a different tractor."
+    },
+    {
+      "alias": "mccormick tractors",
+      "name": "McCormick (built from about 2000)",
+      "button": "McCormick tractors built from about 2000",
+      "note": "The guide had no page for the McCormick tractors built from about 2000 by McCormick Tractors International. Older McCormick and McCormick-Deering tractors are on the guide's International or Farmall page."
+    }
+  ],
+  "make_notes": {
+    "massey-ferguson-ferguson": "The guide did not cover Massey-Harris tractors (built before 1958). A Massey-Harris with the same model number as a Massey Ferguson or Ferguson is a different tractor, so check the badge on yours."
+  },
+  "model_notes": [
+    {
+      "make_slug": "ford-new-holland",
+      "model": "2000",
+      "note": "Ford used the 2000 number for two different tractors: a four-cylinder 2000 from 1962, and the three-cylinder 2000 from 1965 that replaced it, which TractorData calls an entirely different machine. The guide does not say which one its entries are for, and NIOSH's CROPS crossover table covers only the Ford 2000 built 1965-1975. Tell the supplier your tractor's year, engine and serial number.",
+      "sources": [
+        "https://www.tractordata.com/farm-tractors/000/2/5/255-ford-2000.html",
+        "https://www.tractordata.com/farm-tractors/005/1/5/5150-ford-2000.html",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/topics/aginjury/crops/pdfs/ford-3000/Ford-3000-Crossover-models-508.pdf"
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "make_slug": "ford-new-holland",
+      "model": "4000",
+      "note": "Ford used the 4000 number for a four-cylinder tractor from 1962 (2.8 L engine) and for the three-cylinder 4000 from 1965, which TractorData calls entirely different from the old 4000. The guide does not say which one its entries are for, and NIOSH's CROPS crossover table covers only the Ford 4000 built 1965-1975. Tell the supplier your tractor's year, engine and serial number.",
+      "sources": [
+        "https://www.tractordata.com/farm-tractors/000/2/6/262-ford-4000.html",
+        "https://www.tractordata.com/farm-tractors/003/7/7/3771-ford-4000.html",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/topics/aginjury/crops/pdfs/ford-4000/Ford-4000-Crossover-models-508.pdf"
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ]
+}

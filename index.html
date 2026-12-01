@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROPS Finder</title>
+<meta name="description" content="Type a tractor make and model to see which retrofit rollover protective structures (ROPS) the offline Kentucky ROPS Guide listed for it (the guide says its suppliers self-certify their ROPS), with the web archive capture behind every row.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 28V10a10 10 0 0 1 20 0v18' fill='none' stroke='%239a3412' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <p class="eyebrow">Tractor rollover protection</p>
+    <h1>ROPS Finder</h1>
+    <p class="lede">Type a tractor make and model to see which retrofit rollover protective structures (ROPS) the Kentucky ROPS Guide listed for it, who sold them, and how. The guide says its suppliers self-certify their ROPS to national or international standards. The guide is offline, so this is a copy rescued from web archive captures, with the capture behind every row.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="banner" role="note">
+    <p><strong>Listings from copies of the Kentucky ROPS Guide archived <span id="asof">…</span>.</strong> That is when the web archive copied the pages, not when the guide last checked them: some listings were already years out of date then (the guide still named a distributor whose website had been a parked domain since December 2022). They can be wrong or out of date. Confirm the exact tractor version with the supplier before you buy.</p>
+    <p>No listing reads <strong>UNKNOWN</strong>, never &ldquo;no kit exists&rdquo;. For help finding a certified ROPS, call the National ROPS Rebate Program at <a class="tel" href="tel:+18777677748">(877) 767-7748</a> or visit <a href="https://www.ropsr4u.org/" target="_blank" rel="noopener noreferrer">ropsr4u.org</a>.</p>
+  </div>
+
+  <form id="search" role="search" autocomplete="off">
+    <div class="field">
+      <label for="make">Make (optional)</label>
+      <select id="make"><option value="">Any make</option></select>
+    </div>
+    <div class="field">
+      <label for="q">Tractor make and model</label>
+      <input id="q" name="q" type="search" maxlength="200" placeholder="e.g. Ford 8N, MF 135, JD 2040" spellcheck="false">
+    </div>
+    <button type="submit">Look up</button>
+    <p class="formhint">Type the model exactly as it appears on your tractor. Pick a make with an empty model box to browse every model the guide listed for it.</p>
+  </form>
+  <p id="invalid" class="warn" hidden></p>
+
+  <div id="result" aria-live="polite">
+    <noscript><p class="warn">This page needs JavaScript to search. The full data is in <a href="data/rops.csv">data/rops.csv</a>.</p></noscript>
+  </div>
+
+  <section class="info" id="makes">
+    <h2>Makes the guide covered</h2>
+    <p>The guide had one page per make. A make that is not here was not covered: that reads UNKNOWN, not &ldquo;no kit exists&rdquo;. The guide itself said that if your tractor is 1985 or newer and not listed, you should ask the tractor's dealer whether a ROPS is available through their parts system.</p>
+    <ul id="make-list"></ul>
+  </section>
+
+  <section class="info" id="rebates">
+    <h2>Which states have ROPS rebates</h2>
+    <p>As published by the National ROPS Rebate Program on <a href="https://www.ropsr4u.org/rops-program/" target="_blank" rel="noopener noreferrer">ropsr4u.org/rops-program</a>, checked <span id="rebate-checked">…</span>. Whether money is available right now is not published, so every row says to call.</p>
+    <p class="warn" data-rebate="enroll-first"><strong>Enroll before you order.</strong> The same page says &ldquo;ROPS kits purchased or installed prior to enrolling in the National ROPS Rebate Program are not eligible for a rebate&rdquo;, that farmers must be pre-approved before ordering, and &ldquo;without pre-approval from us, your ROPS purchase may not be eligible for a rebate.&rdquo; Once pre-approved, you have ten days to order. If you want a rebate, call <a class="tel" href="tel:+18777677748">(877) 767-7748</a> before you contact any supplier.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">State</th><th scope="col">Rebate terms as published</th><th scope="col">Funding now</th></tr></thead>
+        <tbody id="rebate-rows"></tbody>
+      </table>
+    </div>
+    <p class="note">The same page says the program does not accept custom-fabricated or homemade ROPS, that kits must be certified and include seat belts, and that cabs are not eligible. Professional installation is required in Wisconsin and Illinois.</p>
+  </section>
+
+  <section class="info" id="about">
+    <h2>About this data</h2>
+    <div class="stats">
+      <div class="stat"><b id="count-models">…</b><span>tractor models in the listings</span></div>
+      <div class="stat"><b id="count-makes">…</b><span>makes with any listing</span></div>
+      <div class="stat"><b id="count-suppliers">…</b><span>commercial suppliers with listings</span></div>
+    </div>
+    <p>The Kentucky ROPS Guide was run by the University of Kentucky's Southeast Center for Agricultural Health and Injury Prevention. Its address now shows &ldquo;Under Construction&rdquo; (live check: <span id="live">…</span>). This copy was rebuilt from Internet Archive captures, newest complete copy per page (<span id="asof2">…</span>; the guide's own content may be years older). Every row links to the capture it came from and carries that page's SHA-256 hash. Built <span id="built">…</span>.</p>
+    <p><strong>Not covered:</strong> part numbers, prices, installation, fit checks, used ROPS, and any make or model the guide did not list (for example Massey-Harris, Minneapolis-Moline or Cockshutt). This page shows no ROPS drawings or dimensions and never suggests building or modifying one.</p>
+    <p>Download: <a href="data/rops.csv">rops.csv</a> · <a href="data/rops.json">rops.json</a> · <a href="data/suppliers.csv">suppliers.csv</a> · <a href="data/removed.csv">removed.csv</a> (kits the guide dropped over time) · <a href="data/CHANGES.md">CHANGES.md</a>.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Not affiliated with the University of Kentucky, NIOSH or the National ROPS Rebate Program. Not engineering advice: fit, mounting and installation must be confirmed by the ROPS supplier or a dealer.</p>
+    <p>Built and checked with AI agents (Claude Code) as part of the larcx-idea open-source factory. Nobody from the University of Kentucky, NIOSH, the rebate program or a ROPS supplier has reviewed it. Please report anything wrong on <a href="https://github.com/larcx-idea/rops-finder/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a>.</p>
+  </div>
+</footer>
+
+<script src="data/rops-data.js"></script>
+<script src="js/lookup.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
